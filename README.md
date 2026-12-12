@@ -143,7 +143,6 @@ My contributions span system architecture, application development, model integr
 | --- | --- |
 | [Architecture](docs/architecture.md) | System components, context boundaries and provider policy |
 | [Validation](docs/validation.md) | Recorded results, methodology and remaining acceptance work |
-| [Demo guide](DEMO-GUIDE.md) | Planned walkthrough using public or synthetic inputs |
 
 The current repository contains project documentation only. Application source, model artifacts and private evaluation records are not distributed as part of this preview.
 
