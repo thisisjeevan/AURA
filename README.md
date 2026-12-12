@@ -1,12 +1,36 @@
-# AURA — Multimodal Personal Intelligence
+<div align="center">
 
-**Local-first AI workspace for grounded answers, screen context and permission-aware tools.**
+# AURA
 
-AURA is a research and engineering prototype that connects everyday documents and explicitly shared screen text to a scoped AI workspace. It is designed to help people understand information, troubleshoot problems and work with evidence, while keeping private context local by default.
+### Multimodal Personal Intelligence
+
+**Your context. Your control. Intelligence with evidence.**
+
+A local-first AI workspace for grounded answers, screen context and permission-aware tool use.
+
+![Status](https://img.shields.io/badge/status-active%20development-2563eb)
+![Testing](https://img.shields.io/badge/testing-controlled%20validation-0f766e)
+![Python](https://img.shields.io/badge/Python-3.10-3776ab?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-scoped%20tools-555555)
+
+[Capabilities](#what-aura-does) · [Architecture](#architecture) · [Evaluation](#engineering-evaluation) · [Roadmap](#release-roadmap)
+
+</div>
+
+---
+
+> **Currently under development and testing.** A working local product candidate has completed automated verification. Further real-world testing, reliability improvements and release preparation are planned. A public demo and sanitized source release are intended to follow once the remaining acceptance and publication checks are complete. No fixed release date has been announced.
+
+## Overview
+
+AURA explores how a personal AI assistant can understand the context people intentionally share, retrieve relevant information, and use tools without compromising their control over sensitive data. Rather than sending an entire workspace to a model, it separates local evidence, approved cloud requests, tool permissions and persistent memory.
+
+The current prototype connects documents and explicitly reviewed screen text to a single conversational workspace. It supports practical tasks such as understanding technical documentation, troubleshooting and recalling approved notes.
 
 **Project owner:** Joshi Jeevan Sai  
-**Status:** Controlled local product candidate · December 2026  
-**This repository:** Engineering case study; application source and live deployment are not included.
+**Current milestone:** Controlled local product candidate · December 2026  
+**Repository:** Public engineering preview; application source and live demo are not yet included.
 
 ## What AURA does
 
@@ -80,7 +104,7 @@ Python · FastAPI · SQLite / FTS5 · MCP · Groq · Ollama (guarded optional pr
 
 I am the project owner. My work covers the system design and development of the multimodal workspace, model integration and routing, document retrieval and evidence verification, scoped tool workflows, approval-based memory, and evaluation of the application. The project is an independent engineering prototype rather than a claimed production service.
 
-## Walkthrough
+## Product walkthrough
 
 A representative demo uses public or synthetic documents and a non-sensitive shared browser tab:
 
@@ -90,7 +114,7 @@ A representative demo uses public or synthetic documents and a non-sensitive sha
 4. Review the exact outbound text for a Groq request; approve or cancel it.
 5. Save a note with explicit approval, then verify its persistence.
 
-This describes the demonstrated workflow; no recording or live demo is bundled here.
+The [demo recording guide](DEMO-GUIDE.md) describes how the working local prototype can be demonstrated with public or synthetic inputs. A reviewed recording is planned; no live demo is available yet.
 
 ## Current limitations
 
@@ -100,6 +124,26 @@ This describes the demonstrated workflow; no recording or live demo is bundled h
 - Voice, unrestricted autonomous execution and remote deployment are outside this candidate's supported release scope.
 - No production user count, production latency SLA or public deployment is claimed.
 
-## Release status
+## Release roadmap
 
-The application source is held separately for release review, including dependency notices and owner-selected source licensing. This case study documents the implementation and historical evaluation without redistributing the application, credentials, private documents, test logs, model weights or user data.
+| Milestone | Status |
+| --- | --- |
+| Local workspace, document retrieval and citation inspection | Implemented |
+| Screen OCR, scoped MCP and approved memory workflows | Implemented; automated checks recorded |
+| Optional, explicitly reviewed hosted inference | Implemented; controlled evaluation recorded |
+| Native screen sharing, accessibility and broader real-world testing | Under development / validation |
+| Public walkthrough and reviewed demo recording | Planned |
+| Sanitized application source and dependency/license review | Planned |
+| Public deployment | Not yet scheduled |
+
+The application source is held separately for release review, including dependency notices and owner-selected source licensing. This repository will serve as the public project overview as development progresses. The next intended public milestone is a reviewed demo and source preview, subject to the remaining checks.
+
+---
+
+<div align="center">
+
+**AURA · An independent engineering project by Joshi Jeevan Sai**
+
+Built around grounded intelligence, privacy and human control.
+
+</div>
